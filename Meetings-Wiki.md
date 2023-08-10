@@ -1,0 +1,1 @@
+First meet: In this meeting we define some especific requirements, we talked about the architecture of our project
