@@ -169,7 +169,80 @@ SRS will provide detailed instructions for packaging code and media securely, es
 
 **Accessibility:** The web application must be accessible to users with visual, hearing and motor disabilities, complying with relevant accessibility guidelines.
 
+## **3.4. Performance Requirements**
+a) The system must be capable of supporting at least 100 terminals simultaneously. 
 
+b) The system must be capable of supporting at least 500 simultaneous users in peak load situations. 
+
+c) The system must be capable of handling detailed information for at least 1000 university courses, including course names, codes, professors and schedules. 
+
+**Dynamic Numerical Requirements:** 
+
+(a) The system must be capable of processing at least 200 transactions per minute during peak hours. 
+
+b) The system must generate schedules for a minimum of 100 students in less than 5 seconds in normal situations. 
+
+c) The system must process schedule changes and updates for at least 50 students in less than 1 second. 
+
+## **3.5. Logical Database Requirements**
+1. **Types of Information and Frequency of Use:** 
+
+a) **Types of Information:** Student Data (name, student number, enrolled courses, schedules). 
+
+b) **Frequency of Use:** High - Accessed each time a student logs in and during schedule generation. 
+
+2. **Access Capabilities:** 
+
+a) **Read Access:** Students can view their schedules and enrolled courses. 
+
+b) **Write Access:** Administrators can modify course and schedule information. 
+
+3. **Data Entities and Their Relationships:** 
+
+a) **Data Entities:** Student, Course, Professor, Schedule. 
+
+b) **Relationships:** A student is enrolled in multiple courses; a professor teaches various courses.   
+
+4. **Integrity Constraints:** 
+
+a) Course schedules cannot overlap. 
+
+b) Each student must have a unique student number. 
+
+c) Courses must have at least one assigned professor (can be pending assignment). 
+  
+5. **Data Retention Requirements:** 
+
+a) Schedule records must be retained for at least one year after the course is completed. 
+
+b) Student data must be maintained throughout their enrollment at the university. 
+
+## **3.6. Design Constraints**
+For the project you mentioned, design constraints impose immovable limits and boundaries on solution designers. These constraints may be the result of legacy elements, provided systems or certain specific requirements. They can also include constraints imposed by external standards, regulatory requirements or project constraints. Here are some design constraints specific to your project: 
+
+**Integration with Existing University System:** 2. 
+
+   The timetabling system must be compatible with the university’s existing technology infrastructure. This includes the ability to integrate with student registration systems and course databases. 
+
+**Protection of Student Privacy:** ** The system must comply with privacy regulations. 
+
+   The system must comply with privacy regulations, such as the GDPR, to ensure that students’ personal information, such as preferences and schedules, is adequately protected. 
+
+**Web Accessibility Standards**. 
+
+   The user interface of the web application must comply with web accessibility standards, such as WCAG, to ensure that it is accessible to people with disabilities. 
+
+**University Data Integration:** ** The system must be capable of importing and integrating university data. 
+
+   The system must be able to import and export course data, schedules and other details to and from the university’s academic management system. 
+
+**Server Load Limitations. 
+
+   The system must be designed to handle a maximum of 1000 simultaneous requests for timetable generation without significant performance degradation. 
+
+**Supported Browser Platforms:** ** The web application must be compatible with all major web platforms. 
+
+   The web application must be compatible with the most common web browsers, such as Chrome, Firefox and Safari, in their most recent versions. 
 
 
 
