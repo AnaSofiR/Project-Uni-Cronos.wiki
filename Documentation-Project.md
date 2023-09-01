@@ -142,7 +142,7 @@ SRS will provide detailed instructions for packaging code and media securely, es
 13. The system must provide a search function to find specific courses in the database.
 14. The system must allow university administrators to manage the course database.
 15. The system must guarantee the security and privacy of student data.
-16. The system must generate schedules that meet the minimum credit requirements per semester.
+16. The system must provide a search function for students to find courses about which they want more information.
 17. The system must have a mailbox for students to report problems with the generated schedules.
 18. The system should show administrators feedback on student preferences.
 
@@ -170,7 +170,7 @@ SRS will provide detailed instructions for packaging code and media securely, es
 ## **3.4. Performance Requirements**
 a) The system must be capable of supporting at least 100 terminals simultaneously. 
 
-b) The system must be capable of supporting at least 500 simultaneous users in peak load situations. 
+b) The system must be capable of supporting at least 1000 simultaneous users in peak load situations. 
 
 c) The system must be capable of handling detailed information for at least 1000 university courses, including course names, codes, professors and schedules. 
 
@@ -216,7 +216,6 @@ a) Schedule records must be retained for at least one year after the course is c
 b) Student data must be maintained throughout their enrollment at the university. 
 
 ## **3.6. Design Constraints**
-For the project you mentioned, design constraints impose immovable limits and boundaries on solution designers. These constraints may be the result of legacy elements, provided systems or certain specific requirements. They can also include constraints imposed by external standards, regulatory requirements or project constraints. Here are some design constraints specific to your project: 
 
 **Integration with Existing University System:** 2. 
 
