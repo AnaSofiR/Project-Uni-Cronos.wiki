@@ -127,24 +127,24 @@ SRS will provide detailed instructions for packaging code and media securely, es
 **l) Final messages:** Students will receive a confirmation message once they enter their preferences.
 
 ## **3.2. Functions**
-1. The system must allow students to enter their schedule preferences.
-2. The system must validate the preferences entered to ensure that they are consistent.
-3. The system must consider classroom location restrictions when generating schedules.
-4. The system should generate multiple scheduling options for students to choose from.
-5. The system must allow students to adjust their preferences after the initial generation.
-6. The system must display the generated schedules in an easy to understand format.
-7. The system must allow students to print or export their schedules.
-8.The system should alert students if all their preferences cannot be met due to restrictions.
-9. The system should allow students to save their schedules for future reference.
-10. The system must have an intuitive and easy-to-use interface for students.
-11. The system should generate schedules in a maximum time of 2 seconds even with a large number of preferences.
-12. The system should offer an option to reset preferences to default.
-13. The system must provide a search function to find specific courses in the database.
-14. The system must allow university administrators to manage the course database.
-15. The system must guarantee the security and privacy of student data.
-16. The system must provide a search function for students to find courses about which they want more information.
-17. The system must have a mailbox for students to report problems with the generated schedules.
-18. The system should show administrators feedback on student preferences.
+
+1.The system must allow students to enter their schedule preferences.
+2.The system must validate the entered preferences to ensure they are consistent.
+3.The system should generate multiple schedule options for students to choose from.
+4.The system must allow students to adjust their preferences after the initial generation.
+5.The system must display the generated schedules in an easy to understand format.
+6.The system should alert students if all their preferences cannot be met due to restrictions.
+7.The system should allow students to save their schedules for future reference.
+8.The system should have an intuitive and easy-to-use interface for students.
+9.The system should generate schedules in a maximum time of 2 seconds even with a large number of preferences.
+10.The system must allow university administrators to manage the course database.
+11.The system must guarantee the security and privacy of student data.
+12.The system must provide a search function for students to find courses that they want to learn more about.
+13.The system must have a mailbox for students to report problems with the generated schedules.
+14.The system should show administrators feedback on student suggestions.
+15.The system must be scalable to accommodate more students and subjects in the future.
+16.The system must be available during the critical periods of registration of subjects and generation of schedules.
+17.The system must be able to send notifications or alerts to students in case of changes in classes or conflicts
 
 ## **3.3. Usability Requirements**
 **Effectiveness:** The system should generate accurate and personalized schedules that reflect student preferences at least 95% of the time.
