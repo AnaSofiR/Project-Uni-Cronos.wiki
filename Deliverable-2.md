@@ -1,3 +1,3 @@
 #Architecture & Data
 ## 1.1 Deployment diagram 
-![](https://postimg.cc/K450z5NN)
+![](https://i.postimg.cc/zDs6xtH9/Diagrama-de-despliegue.png)
