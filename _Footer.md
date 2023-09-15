@@ -1,8 +1,38 @@
-# Wednesday 9 August: planning of the basic concepts in the project.
-# Saturday 12 August: delivery one organization.
-# Thursday 17 August: coding start.
-# Saturday 26 August: meeting to discuss progress.
+# Wednesday 9 August: Planning of the basic concepts in the project.
+- What will the project be about?
+- Target audiences.
+- Technology we will use.
+
+# Saturday 12 August: Delivery one organization.
+- Creation of the repository.
+- Backlog creation.
+- Definition of requirements.
+
+# Thursday 17 August: Coding start.
+- Definition of database.
+- Visual structure of the application.
+- Creation of data entry cells.
+
+# Saturday 26 August: Meeting to discuss progress.
+- Division of tasks.
+- Role assignment.
+
 # Saturday 03 September: Correction of delivery one and progress in the project.
-# Thursday 07 September : delivery Two organization.
-# Saturday 09 September: protocol meeting.
-# Monday 11 September: diagrams corrections from delivery two. 
+- Correction of project requirements.
+- Correction of weekly meetings.
+- Commitment to weekly meetings.
+- We fill the database by a percentage.
+
+# Thursday 07 September : Delivery Two organization.
+- Division of tasks of deliverable 2.
+- Understanding of the activities to be carried out.
+
+# Saturday 09 September: Protocol meeting.
+- Video creation of the project.
+- Project discussion.
+- Report of ready activities.
+
+# Monday 11 September: Diagrams corrections from delivery two. 
+- Socialization of delivery diagrams 2.
+- Socialization of fulfilled requirements.
+- Correction of some diagrams.
