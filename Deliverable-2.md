@@ -1,9 +1,9 @@
 # 1. Architecture & Data
 ## 1.1 Deployment Diagram 
-![](https://i.postimg.cc/zDs6xtH9/Diagrama-de-despliegue.png)
+![](https://i.postimg.cc/FRY6C3by/Diagrama-Despliegue-P-gina-1-drawio.png)
 
 ## 1.2 Component Diagram
-![](https://i.postimg.cc/XYp5X8QY/Whats-App-Image-2023-09-14-at-8-49-20-PM.jpg)
+![](https://i.postimg.cc/SKvT9j0J/Diagrama-Componentes-P-gina-2-drawio.png)
 
 ## 1.3 Data Model 
 ![](https://i.postimg.cc/wvKLCm5T/Whats-App-Image-2023-09-14-at-8-48-03-PM.jpg)
