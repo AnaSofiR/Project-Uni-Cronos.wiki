@@ -6,7 +6,7 @@
 ![](https://i.postimg.cc/SKvT9j0J/Diagrama-Componentes-P-gina-2-drawio.png)
 
 ## 1.3 Data Model 
-![](https://i.postimg.cc/wvKLCm5T/Whats-App-Image-2023-09-14-at-8-48-03-PM.jpg)
+![](https://i.postimg.cc/G3xgTTHB/Whats-App-Image-2023-09-28-at-9-57-08-AM.jpg)
 
 # 2. Mockup
 ![](https://i.postimg.cc/KjzrZyW0/Screen-1-1x.png)
