@@ -10,7 +10,10 @@
 
 # 2. Corporate Image
 ![](https://i.postimg.cc/kgGbmb5X/logo.jpg)
+##**Slongan:** Tus gustos se convierten en tu horario ideal
 
+# 3. Repository
+https://github.com/AnaSofiR/Project-Uni-Cronos
 
 # 4. Link Video
 https://youtu.be/yZ1zZnvvOXo?si=tUXRM7xSavzzGLid
