@@ -19,3 +19,4 @@ https://youtu.be/yZ1zZnvvOXo?si=tUXRM7xSavzzGLid
 https://dev.azure.com/biasguard/Uni-Cronos
 
 ## 4.3 Retrospective
+![](https://i.postimg.cc/N0GPYbH2/Diagrama-sin-t-tulo-P-gina-1-drawio.png)
