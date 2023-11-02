@@ -46,16 +46,21 @@
 - Correction of some diagrams.
 
 ## Monday 9 october:
-- we make progress on the frontend
-- we make progress on the backend
+- We make progress on the frontend
+- We make progress on the backend
 - We investigate machine learning
 
 ## Tuesday 10 october:
-- we make progress on the frontend
-- we make progress on the backend
+- We make progress on the frontend
+- We make progress on the backend
 - We investigate machine learning
 
 ## Friday 13 october: 
-- we make progress on the frontend
-- we make progress on the backend
+- We make progress on the frontend
+- We make progress on the backend
 - We investigate machine learning
+
+## Tuesday 19 october:
+- We make progress on the frontend
+- We make progress on the backend
+- We define that we going to work with chatGPT
