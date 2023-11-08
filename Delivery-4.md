@@ -15,6 +15,13 @@
 ![](https://i.postimg.cc/52BmXvV5/Diagrama-Componentes-P-gina-2-P-gina-1-drawio.png)
 
 # **4. Usability Analysis**
+| Comment / Observation                                       | Improvement Action                              | Improvement Implementation |
+|------------------------------------------------------------|--------------------------------------------------|----------------------------|
+| It is a good App which is very practical for students...   | Expand the catalog of available subjects         | No, but it will be taken into account for a next spring |
+| The app is very practical, which helps each student...     | Be able to compare schedules with other similar ones | No, at this time it is not viable for the App |
+| This App is functional but it looks very unfriendly...    | Improve the front end of the App                 | Yes, this is one of the advances we are working on |
+| This App is functional but it looks very unfriendly...    | Being able to send my schedules to my colleagues | Yes, this function can be used in the future |
+
 
 # **5. Future Work**
 
