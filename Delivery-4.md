@@ -42,6 +42,10 @@
 
 
 # **5. Future Work**
+* Alerting students to changes in schedules 
+* Alert students to scheduling restrictions
+* Allow students to share their schedules 
+* Allow changes in the schedule to be made to persons desired by the user 
 
 # **6. Repository**
 https://github.com/AnaSofiR/Project-Uni-Cronos
