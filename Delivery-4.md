@@ -1,5 +1,23 @@
 # **1. Project Requirements**
-
+| Requirement Identifier | Requirement | Developed |
+| --------------------- | ----------- | --------- |
+| 1 | Enter preferences | Yes |
+| 2 | Validate preferences | Yes |
+| 3 | Multiple schedules | Yes |
+| 4 | Adjust preferences | Yes |
+| 5 | Visually easy | Yes |
+| 6 | Alert for restrictions | No |
+| 7 | Save schedules | Yes |
+| 8 | Intuitive interface | Yes |
+| 9 | Efficiency | Yes |
+| 10 | Database management | Yes |
+| 11 | Security and privacy | Yes |
+| 12 | Search for courses | Yes |
+| 13 | Suggestions mailbox | Yes |
+| 14 | Display suggestions | Yes |
+| 15 | Scalability | Yes |
+| 16 | Availability | Yes |
+| 17 | Alert on changes | No |
 # **2. Poster**
 ![](https://i.postimg.cc/3NDW8tLD/UNICRONOS.jpg)
 
