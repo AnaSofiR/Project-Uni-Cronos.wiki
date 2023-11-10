@@ -28,6 +28,7 @@
 ![](https://i.postimg.cc/N0GPYbH2/Diagrama-sin-t-tulo-P-gina-1-drawio.png)
 
 ## **3.3 Implementation View**
+![](https://i.postimg.cc/dQgXd8zg/Diagrama-Componentes-P-gina-2-P-gina-2-drawio.png)
 
 ## **3.4 Deployment Diagram**
 ![](https://i.postimg.cc/52BmXvV5/Diagrama-Componentes-P-gina-2-P-gina-1-drawio.png)
