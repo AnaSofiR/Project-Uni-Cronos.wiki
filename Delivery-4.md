@@ -23,6 +23,7 @@
 
 # **3. System Design**
 ## **3.1 Logic View**
+![](https://i.postimg.cc/9MhjJMFw/Diagrama-Clases-drawio.png)
 
 ## **3.2 Data Model**
 ![](https://i.postimg.cc/N0GPYbH2/Diagrama-sin-t-tulo-P-gina-1-drawio.png)
